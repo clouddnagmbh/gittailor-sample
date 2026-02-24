@@ -14,3 +14,10 @@ function listBooks() {
 
 module.exports.addBook = addBook;
 module.exports.listBooks = listBooks;
+
+function searchByTitle(query) {
+  const q = query.toLowerCase();
+  return books.filter((b) => b.title.toLowerCase().includes(q));
+}
+
+module.exports.searchByTitle = searchByTitle;
