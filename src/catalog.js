@@ -3,7 +3,7 @@
 const books = [];
 
 function addBook(title, author) {
-  const book = { id: books.length + 1, title, author };
+  const book = { id: books.length + 1, title, author: normalizeAuthor(author) };
   books.push(book);
   return book;
 }
@@ -21,3 +21,7 @@ function searchByTitle(query) {
 }
 
 module.exports.searchByTitle = searchByTitle;
+
+function normalizeAuthor(name) {
+  return String(name).trim().replace(/\s+/g, ' ');
+}
