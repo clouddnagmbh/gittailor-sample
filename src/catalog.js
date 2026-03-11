@@ -25,3 +25,15 @@ module.exports.searchByTitle = searchByTitle;
 function normalizeAuthor(name) {
   return String(name).trim().replace(/\s+/g, ' ');
 }
+
+function isValidIsbn(value) {
+  const digits = String(value).replace(/[^0-9]/g, '');
+  if (digits.length !== 13) return false;
+  let sum = 0;
+  for (let i = 0; i < 13; i++) {
+    sum += Number(digits[i]) * (i % 2 === 1 ? 1 : 3);
+  }
+  return sum % 10 === 0;
+}
+
+module.exports.isValidIsbn = isValidIsbn;
