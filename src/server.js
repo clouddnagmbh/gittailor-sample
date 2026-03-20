@@ -8,7 +8,6 @@ const server = http.createServer((req, res) => {
     res.end(JSON.stringify(catalog.listBooks()));
     return;
   }
-  res.statusCode = 200;
   res.end('ok');
 });
 
