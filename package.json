@@ -8,5 +8,9 @@
     "start": "node src/server.js",
     "test": "node --test"
   },
+  "dependencies": {
+    "@sap/cds": "^7.9.0",
+    "express": "^4.19.0"
+  },
   "license": "CC0-1.0"
 }
