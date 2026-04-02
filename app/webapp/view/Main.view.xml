@@ -1,0 +1,21 @@
+<mvc:View controllerName="sample.bookshop.controller.Main"
+          xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m">
+  <Page title="{i18n>appTitle}">
+    <content>
+      <Table id="booksTable" items="{/Books}">
+        <columns>
+          <Column><Text text="{i18n>title}"/></Column>
+          <Column><Text text="{i18n>author}"/></Column>
+        </columns>
+        <items>
+          <ColumnListItem>
+            <cells>
+              <Text text="{title}"/>
+              <Text text="{author/name}"/>
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+    </content>
+  </Page>
+</mvc:View>
