@@ -2,5 +2,5 @@ server:
   port: 8080
   host: 0.0.0.0
 logging:
-  level: info
+  level: debug
   format: json
