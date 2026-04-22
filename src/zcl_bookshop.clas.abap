@@ -1,0 +1,12 @@
+CLASS zcl_bookshop DEFINITION PUBLIC FINAL CREATE PUBLIC.
+  PUBLIC SECTION.
+    METHODS get_price
+      IMPORTING iv_isbn         TYPE string
+      RETURNING VALUE(rv_price) TYPE p LENGTH 9 DECIMALS 2.
+ENDCLASS.
+
+CLASS zcl_bookshop IMPLEMENTATION.
+  METHOD get_price.
+    rv_price = '9.90'.
+  ENDMETHOD.
+ENDCLASS.
