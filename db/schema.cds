@@ -11,4 +11,5 @@ entity Books : cuid, managed {
   title  : localized String(111);
   author : Association to Authors;
   stock  : Integer;
+  genre  : String(40);
 }

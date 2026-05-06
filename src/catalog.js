@@ -2,8 +2,8 @@
 // In-memory catalog of books.
 const books = [];
 
-function addBook(title, author) {
-  const book = { id: books.length + 1, title, author: normalizeAuthor(author) };
+function addBook(title, author, category = "general") {
+  const book = { id: books.length + 1, title, author: normalizeAuthor(author), category };
   books.push(book);
   return book;
 }
@@ -37,3 +37,9 @@ function isValidIsbn(value) {
 }
 
 module.exports.isValidIsbn = isValidIsbn;
+
+function listCategories() {
+  return [...new Set(books.map((b) => b.category))].sort();
+}
+
+module.exports.listCategories = listCategories;
