@@ -43,3 +43,10 @@ function listCategories() {
 }
 
 module.exports.listCategories = listCategories;
+
+function setPrice(book, cents) {
+  book.priceCents = cents;
+  return book;
+}
+
+module.exports.setPrice = setPrice;
