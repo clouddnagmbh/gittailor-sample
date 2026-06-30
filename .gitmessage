@@ -1,0 +1,5 @@
+
+# <type>(<scope>): <subject>        (72 characters at most)
+#
+# Types: feat fix docs refactor test chore perf build
+# Body: explain the why, not the what.
