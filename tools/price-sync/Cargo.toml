@@ -1,0 +1,13 @@
+[package]
+name = "price-sync"
+version = "0.1.0"
+edition = "2021"
+description = "Synchronises book prices from a CSV export"
+
+[dependencies]
+serde = { version = "1.0.200", features = ["derive"] }
+anyhow = "1.0.86"
+
+[profile.release]
+lto = true
+opt-level = 3
