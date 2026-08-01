@@ -50,3 +50,9 @@ function setPrice(book, cents) {
 }
 
 module.exports.setPrice = setPrice;
+
+function filterByCategory(category) {
+  return books.filter((b) => b.category === category);
+}
+
+module.exports.filterByCategory = filterByCategory;
