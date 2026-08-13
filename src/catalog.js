@@ -56,3 +56,12 @@ function filterByCategory(category) {
 }
 
 module.exports.filterByCategory = filterByCategory;
+
+const reviews = [];
+
+function addReview(bookId, stars, text) {
+  reviews.push({ bookId, stars, text });
+  return reviews.length;
+}
+
+module.exports.addReview = addReview;
