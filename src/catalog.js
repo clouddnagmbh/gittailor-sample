@@ -50,3 +50,18 @@ function setPrice(book, cents) {
 }
 
 module.exports.setPrice = setPrice;
+
+function filterByCategory(category) {
+  return books.filter((b) => b.category === category);
+}
+
+module.exports.filterByCategory = filterByCategory;
+
+const reviews = [];
+
+function addReview(bookId, stars, text) {
+  reviews.push({ bookId, stars, text });
+  return reviews.length;
+}
+
+module.exports.addReview = addReview;

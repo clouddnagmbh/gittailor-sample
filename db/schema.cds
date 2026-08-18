@@ -13,3 +13,9 @@ entity Books : cuid, managed {
   stock  : Integer;
   genre  : String(40);
 }
+
+entity Reviews : cuid, managed {
+  book   : Association to Books;
+  stars  : Integer;
+  text   : String(1000);
+}
