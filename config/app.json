@@ -1,5 +1,5 @@
 {
   "app": { "name": "Bookshop", "locale": "en" },
-  "catalog": { "pageSize": 20, "currency": "EUR" },
+  "catalog": { "pageSize": 25, "currency": "EUR" },
   "features": { "search": true, "reviews": true }
 }
