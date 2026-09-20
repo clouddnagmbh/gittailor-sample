@@ -65,3 +65,9 @@ function addReview(bookId, stars, text) {
 }
 
 module.exports.addReview = addReview;
+
+function importBooks(rows) {
+  return rows.map((r) => addBook(r.title, r.author, r.category));
+}
+
+module.exports.importBooks = importBooks;
