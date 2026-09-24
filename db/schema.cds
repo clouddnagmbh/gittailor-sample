@@ -19,3 +19,8 @@ entity Reviews : cuid, managed {
   stars  : Integer;
   text   : String(1000);
 }
+
+entity Wishlists : cuid, managed {
+  owner : String(80);
+  books : Association to many Books;
+}
