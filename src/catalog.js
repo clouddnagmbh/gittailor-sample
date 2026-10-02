@@ -71,3 +71,12 @@ function importBooks(rows) {
 }
 
 module.exports.importBooks = importBooks;
+
+const wishlist = new Set();
+
+function wish(bookId) {
+  wishlist.add(bookId);
+  return wishlist.size;
+}
+
+module.exports.wish = wish;
