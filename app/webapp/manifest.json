@@ -3,7 +3,7 @@
   "sap.app": {
     "id": "sample.bookshop",
     "type": "application",
-    "applicationVersion": { "version": "1.1.0" },
+    "applicationVersion": { "version": "1.2.0" },
     "title": "{{appTitle}}"
   },
   "sap.ui5": {
