@@ -6,3 +6,7 @@
 
 ## 1.1.0
 - Category filter, reviews, search field
+
+## 1.2.0
+- Bulk import, rounding fix, 25 books per page
+- Upgrade to SAP CAP 8
