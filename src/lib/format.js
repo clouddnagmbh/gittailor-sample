@@ -7,7 +7,7 @@ function pad(value, width) {
 module.exports = { pad, formatPrice };
 
 function formatPrice(cents) {
-  return (cents / 100).toFixed(2) + ' EUR';
+  return (Math.round(cents) / 100).toFixed(2) + ' EUR';
 }
 
 
