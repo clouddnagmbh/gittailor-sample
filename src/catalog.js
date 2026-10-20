@@ -3,6 +3,7 @@
 const books = [];
 
 function addBook(title, author, category = "general") {
+  if (!title) throw new TypeError("title is required");
   const book = { id: books.length + 1, title, author: normalizeAuthor(author), category };
   books.push(book);
   return book;
