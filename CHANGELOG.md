@@ -10,3 +10,6 @@
 ## 1.2.0
 - Bulk import, rounding fix, 25 books per page
 - Upgrade to SAP CAP 8
+
+## 1.3.0 (unreleased)
+- Wishlist (in progress)
