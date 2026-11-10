@@ -7,7 +7,7 @@ function pad(value, width) {
 module.exports = { pad, formatPrice };
 
 function formatPrice(cents) {
-  return (cents / 100).toFixed(2) + ' EUR';
+  return new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(cents / 100);
 }
 
 
