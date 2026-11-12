@@ -7,12 +7,14 @@
         <columns>
           <Column><Text text="{i18n>title}"/></Column>
           <Column><Text text="{i18n>author}"/></Column>
+          <Column><Text text="Rating"/></Column>
         </columns>
         <items>
           <ColumnListItem>
             <cells>
               <Text text="{title}"/>
               <Text text="{author/name}"/>
+              <Text text="{rating}"/>
             </cells>
           </ColumnListItem>
         </items>
