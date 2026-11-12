@@ -71,3 +71,11 @@ function importBooks(rows) {
 }
 
 module.exports.importBooks = importBooks;
+
+function rate(book, stars) {
+  if (stars < 1 || stars > 6) throw new RangeError('stars must be 1..5');
+  book.rating = stars;
+  return book;
+}
+
+module.exports.rate = rate;
