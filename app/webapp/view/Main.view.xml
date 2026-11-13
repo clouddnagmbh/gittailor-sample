@@ -7,7 +7,7 @@
         <columns>
           <Column><Text text="{i18n>title}"/></Column>
           <Column><Text text="{i18n>author}"/></Column>
-          <Column><Text text="Rating"/></Column>
+          <Column><Text text="{i18n>rating}"/></Column>
         </columns>
         <items>
           <ColumnListItem>
