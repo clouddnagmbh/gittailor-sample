@@ -19,3 +19,9 @@ entity Reviews : cuid, managed {
   stars  : Integer;
   text   : String(1000);
 }
+
+entity Inventory : managed {
+  key book     : Association to Books;
+      location : String(40);
+      onHand   : Integer;
+}
